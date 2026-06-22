@@ -68,6 +68,15 @@ const wardrobeItems = {
     price: 500,
     render: 'tshirt_sigma',
     color: '#575757',
+    hidden: true
+  },
+  'body_brainrot': {
+    id: 'body_brainrot',
+    name: 'Футболка Брейнрот',
+    slot: 'body',
+    price: 500,
+    render: 'tshirt_brainrot',
+    color: '#575757',
   },
 
   // ========== РУКИ (arms) ==========
